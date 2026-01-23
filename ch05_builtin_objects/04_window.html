@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body bgcolor="5f5f5f">
+  <script>
+    //window는 전역개체라서 window.을 명시하지 않아도 된다.
+    // alert("이건 얼럿이라 읽는다.")
+    // confirm("이건 확인 취소 창이다.(confirm)")
+    // prompt("비밀번호를 입력해라")
+    // open('https://www.naver.com')
+    let myExec;
+    function myFunction(){
+      myExec = setTimeout(function(){console.log('5초 후 프로그램 실행')} , 5000);//단위는 밀리세컨드
+    }
+    myFunction();
+  </script>
+</body>
+</html>
