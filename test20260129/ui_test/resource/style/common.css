@@ -1,0 +1,204 @@
+header {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 7px;
+  font-size: 12px;
+  position: sticky;/*따라 내려오게*/
+  top: 0;
+  /* font-family: 'Nexon'; */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: scroll;
+  overflow-x: hidden;
+}
+
+.square{
+  /* height: 100%; */
+}
+
+.container {
+  display: flex;                /* Flexbox 사용 */
+  justify-content: center;      /* 수평 중앙 정렬 */
+  align-items: center;          /* 수직 중앙 정렬 */
+  height: 150px;                /* 부모의 높이를 화면 전체로 설정(예시) */
+  /* margin-bottom: 0; */
+  /* padding: 0; */
+  /* margin-top: 100px; */
+  /* margin-bottom: ; */
+}
+
+.container2 {
+  /* margin-top: 0; */
+  display: flex;                /* Flexbox 사용 */
+  justify-content: center;      /* 수평 중앙 정렬 */
+  align-items: center;          /* 수직 중앙 정렬 */
+  height: 70px;                /* 부모의 높이를 화면 전체로 설정(예시) */
+  /* margin-bottom: 50px; */
+}
+
+.container3 {
+  display: flex;                /* Flexbox 사용 */
+  justify-content: center;      /* 수평 중앙 정렬 */
+  align-items: center;          /* 수직 중앙 정렬 */
+  height: 50px;
+}
+
+/* 
+img {
+  transform: translate(50vh, 20vh);
+} */
+
+
+.anotherP {
+  box-sizing: border-box;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  background-color: white;
+  color: gray;
+  font-family: 'Nexon';
+  border-width: thin;
+
+  font-size: 15px;
+}
+
+.alreadyP {
+  box-sizing: border-box;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  background-color: white;
+  font-family: 'Nexon';
+  font-size: 15px;
+}
+
+.anotherP:hover{
+  transition-property:all;/*속성값*/
+	transition-duration:0.3s;/*효과를 완료하는데 걸리는 시간*/
+	transition-timing-function:ease-in-out;/*효과의 속도곡선*/
+	transition-delay:0;
+  color: #0077ff;
+}
+
+p{
+  font-size: 11px;
+  color: gray;
+}
+
+span{
+  text-align: left;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+
+input{
+  /* box-sizing: border-box; */
+  border-color: gray;
+  margin-right: 10px;
+  width: 190px;
+  height: 40px;
+  font-size: 2rem;
+  /* line-height: 20px; */
+}
+
+input::placeholder{
+  font-size: 20px;
+  /* padding-bottom: ; */
+}
+
+input:focus{
+  border-color: #0077ff; 
+  outline: none;
+}
+
+#login{
+  box-sizing: border-box;
+  border: none;
+  margin-top: 30px;
+  margin-right: 10px;
+  /* margin-bottom: ; */
+  width: 410px;
+  height: 40px; 
+  background-color: black;
+  color: white;
+}
+
+#login:hover{
+  transition-property:all;/*속성값*/
+	transition-duration:0.3s;/*효과를 완료하는데 걸리는 시간*/
+	transition-timing-function:ease-in-out;/*효과의 속도곡선*/
+	transition-delay:0;
+  background-color: #0077ff;
+}
+
+#underCover{
+  display: inline-block;
+  box-sizing: border-box;
+  border : 2px solid grey;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  border-width : thin;
+
+  margin-top: 20px;
+
+
+  position: relative;
+  left: calc(50% - 250px);
+}
+
+.guide{
+  /* margin-right: 0px; */
+}
+
+#info{
+  box-sizing: border-box;
+  margin-left: 190px;
+  margin-right: 40px;
+  border: none;
+  background-color: white;
+  color : gray;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: 'Nexon';
+}
+
+#info:hover{
+  transition-property:all;/*속성값*/
+	transition-duration:0.3s;/*효과를 완료하는데 걸리는 시간*/
+	transition-timing-function:ease-in-out;/*효과의 속도곡선*/
+	transition-delay:0;
+  color: #0077ff;
+}
+
+
+li {
+  /* margin: 0;
+  padding: 0; */
+  font-size: 12px;
+  color: gray;
+  margin-left: 10px;
+}
+
+footer{
+  color: gray;
+  font-size: 11px;
+  /* display: flex;      */
+  /* position : absolute; */
+  /* bottom: 10px; 일정이상 길이가 안되면 등장 안하게 해야한다 */
+  /* */
+  
+  position : relative;
+  bottom : 0;
+  left: calc(50% - 130px);
+}
+
+@font-face {
+  font-family: 'Nexon';
+  src: url(../font/NEXONLv1GothicRegular.ttf);
+}
